@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "558547924741",
+    "project_id": "attend23-466aa",
+    "storage_bucket": "attend23-466aa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:558547924741:android:9e5ecfd2d6560594f1a96c",
+        "android_client_info": {
+          "package_name": "com.example.attendease_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "558547924741-91g7uqm7bo9p0kd8fgd8vvu7q2risdo4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFPRfDs1gVrYMVzbjZnGUYPbEYOz6hMeI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "558547924741-91g7uqm7bo9p0kd8fgd8vvu7q2risdo4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
